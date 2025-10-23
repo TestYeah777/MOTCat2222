@@ -1,4 +1,4 @@
-# MOTCat
+# Copy from [MOTCat](https://github.com/Innse/MOTCat)
 <details>
 <summary>
   <b>Multimodal Optimal Transport-based Co-Attention Transformer with Global Structure Consistency for Survival Prediction</b>, ICCV 2023.
